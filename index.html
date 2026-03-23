@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hashing Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>🔐 Hashing (SHA-256)</h2>
+
+    <label>Enter Text:</label><br>
+    <input type="text" id="inputText"><br>
+
+    <button onclick="generateHash()">Generate Hash</button>
+
+    <h3>Hash Output:</h3>
+    <p id="hashOutput"></p>
+
+    <hr>
+
+    <h3>Verify Same Input</h3>
+    <input type="text" id="verifyText">
+    <br>
+    <button onclick="verifyHash()">Verify</button>
+
+    <p id="verifyResult"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
